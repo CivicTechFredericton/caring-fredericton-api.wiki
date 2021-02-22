@@ -2,6 +2,23 @@
 
 This document outlines the various steps used to setup a development environment for working with the Caring Calendar code.
 
+## Prerequisites
+
+### Setup AWS Account Credentials
+
+1. Create a folder in your home directory called .aws if it does not already exist.  For example:
+   ```
+   Windows - C:\Users\<username>\.aws 
+   Linux - /home/<username>/.aws
+   Mac -  Users/<username>/.aws
+   ```
+2. Download the AWS credentials file from [here](https://ct-fred-images.s3.ca-central-1.amazonaws.com/credentials)
+   * NOTES: 
+      * There is no file extension; if the editor adds one after the file is saved it must be renamed
+      * These are temporary credentials to be replaced once you have an account created
+3. Request a new user in the AWS account
+4. Update the credentials file with the access key id and secret access key provided
+
 ## Ubuntu Linux
 
 1. Ensure python3.8 is installed
@@ -27,7 +44,7 @@ This document outlines the various steps used to setup a development environment
 
 ## Windows
 
-Due to the limitations in the way python3 is setup the project cannot be run natively in Windows.  The recommended solution is to setup the code using a virtual machine image with all of the dev tools pre-installed.  The steps for this can be found below:
+Due to the limitations in the way python3 is setup the project cannot be run natively in Windows.  The recommended solution is to setup the code using a virtual machine image with all of the development tools pre-installed.  The steps for this can be found below:
 
 1. Install the latest version of [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 1. Download the base image from [here](https://ct-fred-images.s3.ca-central-1.amazonaws.com/Ubuntu.ova)
