@@ -1,4 +1,5 @@
-Welcome to the Caring Calendar Wiki
+Welcome to the Caring Calendar API project Wiki.
+
 
 
 
